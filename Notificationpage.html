@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Notificationpage.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <title>Notifications</title>
+
+</head>
+
+<body>
+    <div class="container-fluid">
+        <!-- first collumn -->
+        <div class="row min-vh-100" style="background-color: black; color: white;">
+            <nav class="d-none d-md-flex flex-column col-md-1 col-lg-1 col-xl-3 left-sidebar border-end border-secondary  min-height: 100vh;"
+                style="border-color: #2F3336 !important;">
+                <div class=" todo-li  d-flex flex-column    px-2   w-100 position-sticky top-0  ">
+                    <div class="">
+                        <svg class=" grok1 mt-3 " xmlns="http://www.w3.org/2000/svg "
+                            viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                            <path fill="rgb(255, 255, 255)"
+                                d="M453.2 112L523.8 112L369.6 288.2L551 528L409 528L297.7 382.6L170.5 528L99.8 528L264.7 339.5L90.8 112L236.4 112L336.9 244.9L453.2 112zM428.4 485.8L467.5 485.8L215.1 152L173.1 152L428.4 485.8z" />
+                        </svg>
+                    </div>
+
+                    <a href="#" class="  text-decoration-none text-light ">
+                        <div class="d-flex flex-row mighthy gap-2">
+                            <svg class="grok" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                                <path fill="rgb(255, 255, 255)"
+                                    d="M341.8 72.6C329.5 61.2 310.5 61.2 298.3 72.6L74.3 280.6C64.7 289.6 61.5 303.5 66.3 315.7C71.1 327.9 82.8 336 96 336L112 336L112 512C112 547.3 140.7 576 176 576L464 576C499.3 576 528 547.3 528 512L528 336L544 336C557.2 336 569 327.9 573.8 315.7C578.6 303.5 575.4 289.5 565.8 280.6L341.8 72.6zM304 384L336 384C362.5 384 384 405.5 384 432L384 528L256 528L256 432C256 405.5 277.5 384 304 384z" />
+                            </svg>
+
+
+                            <span class="   fs-5">Home</span>
+                        </div>
+                    </a>
+
+                    <a href="#" class=" text-decoration-none text-light">
+                        <div class="d-flex flex-row mighthy gap-2 ">
+                            <svg class="grok" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                                <!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                                <path fill="rgb(255, 255, 255)"
+                                    d="M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440C360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z" />
+                            </svg>
+
+
+
+
+                            <span class="  fs-5">Explore</span>
+                        </div>
+                    </a>
+
+
+                    <a href="" class=" text-decoration-none text-light">
+                        <div class="d-flex flex-row mighthy  gap-2 ">
+                            <svg class="grok" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                                <path fill="rgb(255, 255, 255)"
+                                    d="M320 64C302.3 64 288 78.3 288 96L288 99.2C215 114 160 178.6 160 256L160 277.7C160 325.8 143.6 372.5 113.6 410.1L103.8 422.3C98.7 428.6 96 436.4 96 444.5C96 464.1 111.9 480 131.5 480L508.4 480C528 480 543.9 464.1 543.9 444.5C543.9 436.4 541.2 428.6 536.1 422.3L526.3 410.1C496.4 372.5 480 325.8 480 277.7L480 256C480 178.6 425 114 352 99.2L352 96C352 78.3 337.7 64 320 64zM258 528C265.1 555.6 290.2 576 320 576C349.8 576 374.9 555.6 382 528L258 528z" />
+                            </svg>
+
+
+                            <span class=" fs-5">Notifications</span>
+                        </div>
+                    </a>
+                    <a href="#" class="text-decoration-none text-light">
+                        <div class="d-flex flex-row mighthy  gap-2">
+                            <svg class="grok" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                                <path fill="rgb(255, 255, 255)"
+                                    d="M115.9 448.9C83.3 408.6 64 358.4 64 304C64 171.5 178.6 64 320 64C461.4 64 576 171.5 576 304C576 436.5 461.4 544 320 544C283.5 544 248.8 536.8 217.4 524L101 573.9C97.3 575.5 93.5 576 89.5 576C75.4 576 64 564.6 64 550.5C64 546.2 65.1 542 67.1 538.3L115.9 448.9zM153.2 418.7C165.4 433.8 167.3 454.8 158 471.9L140 505L198.5 479.9C210.3 474.8 223.7 474.7 235.6 479.6C261.3 490.1 289.8 496 319.9 496C437.7 496 527.9 407.2 527.9 304C527.9 200.8 437.8 112 320 112C202.2 112 112 200.8 112 304C112 346.8 127.1 386.4 153.2 418.7z" />
+                            </svg>
+
+                            <span class=" fs-5">Chat</span>
+                        </div>
+
+
+                    </a>
+
+                    <a href="#" class="  text-decoration-none text-light">
+                        <div class="d-flex flex-row mighthy  gap-2">
+                            <svg class="grok" xmlns="http://w3.org" viewBox="0 0 512 512">
+
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M197.76 325.52l170.197-125.803c8.342-6.186 20.267-3.776 24.256 5.803 20.907 50.539 11.563 111.253-30.08 152.939-41.621 41.685-99.562 50.816-152.512 29.994l-57.834 26.816c82.965 56.768 183.701 42.731 246.656-20.33 49.941-50.006 65.408-118.166 50.944-179.627l.128.149c-20.971-90.282 5.162-126.378 58.666-200.17 1.28-1.75 2.56-3.499 3.819-5.291l-70.421 70.507v-.214l-243.883 245.27m-35.072 30.528c-59.563-56.96-49.28-145.088 1.515-195.926 37.568-37.61 99.136-52.97 152.874-30.4l57.707-26.666a166.554 166.554 0 00-39.019-21.334 191.467 191.467 0 00-208.042 41.942c-54.038 54.101-71.04 137.301-41.856 208.298 21.802 53.056-13.931 90.582-49.92 128.47C23.104 473.915 10.304 487.333 0 501.541l162.56-145.386"
+                                    fill="#ffffff" />
+                            </svg>
+
+
+                            <span class=" fs-5">Grok</span>
+                        </div>
+                    </a>
+                    <a href="#" class=" text-decoration-none text-light">
+                        <div class="d-flex flex-row mighthy  gap-2">
+                            <svg class="grok" xmlns="http://www.w3.org/2000/svg"
+                                viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                                <path fill="rgb(255, 255, 255)"
+                                    d="M453.2 112L523.8 112L369.6 288.2L551 528L409 528L297.7 382.6L170.5 528L99.8 528L264.7 339.5L90.8 112L236.4 112L336.9 244.9L453.2 112zM428.4 485.8L467.5 485.8L215.1 152L173.1 152L428.4 485.8z" />
+                            </svg>
+                            <span class="  fs-5">Premium</span>
+                        </div>
+
+                    </a>
+                    <a href="Profilepage.html" class="  text-decoration-none text-light">
+                        <div class="d-flex flex-row mighthy  gap-2">
+                            <svg class="grok" xmlns="http://w3.org" viewBox="0 0 400 400" width="100%" height="100%">
+                                <!-- Scaled-up Black Silhouette with Thick White Border -->
+                                <g fill="#000000" stroke="#FFFFFF" stroke-width="24" stroke-linejoin="round">
+                                    <!-- Larger Head -->
+                                    <circle cx="200" cy="130" r="70" />
+                                    <!-- Larger Shoulders -->
+                                    <path d="M200 225c-70 0-125 50-125 115v20h250v-20c0-65-55-115-125-115z" />
+                                </g>
+                            </svg>
+                            <span class="   fs-5">Profile</span>
+                        </div>
+                    </a>
+
+
+                    <a href="#" class=" text-decoration-none text-light ">
+                        <div class="d-flex flex-row mighthy  gap-2">
+                            <svg class="grok" xmlns="http://w3.org" viewBox="0 0 400 400" width="100%" height="100%">
+                                <!-- Slightly Smaller Outer Black Circle with Thick White Border -->
+                                <circle cx="200" cy="200" r="140" fill="#000000" stroke="#FFFFFF" stroke-width="24" />
+
+                                <!-- Adjusted Inner Three Dots -->
+                                <g fill="#FFFFFF">
+
+                                    <circle cx="135" cy="200" r="18" />
+
+                                    <circle cx="200" cy="200" r="18" />
+
+                                    <circle cx="265" cy="200" r="18" />
+                                </g>
+                            </svg>
+
+                            <span class=" fs-5">More</span>
+                        </div>
+                    </a>
+                    <div class="box40">Post</div>
+
+
+                    <div class="  d-flex align-items-center px-2 "
+                        style="justify-content: space-between; margin-top: 60px; ">
+                        <div class="box22" style="display: flex; gap: 10px; ">
+                            <img class="rounded-circle" src="L3IckpFX_x96 copy 2.jpg"
+                                style="width: 40px; height: 40px; object-fit: cover;" alt="">
+                            <div class="d-flex flex-column box21 ">
+                                <span class="name">John</span>
+                                <span class="handle">@ceej_jj</span>
+                            </div>
+                        </div>
+
+                        <div>•••</div>
+
+                    </div>
+
+                </div>
+
+            </nav>
+
+
+            <!-- middle -->
+            <main class=" col-12 col-md-11 col-lg-7 col-xl-5 p-0 main-content  ">
+
+                <nav>
+                    <div class="parent position-sticky top-0 ">
+                        <div class="d-flex justify-content-between px-3 py-3">
+                            <h3 class="first-notif">Notifications</h3>
+                            <svg xmlns="http://w3.org" viewBox="0 0 24 24" width="18" height="18" fill="none"
+                                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                                <path
+                                    d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.1a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z" />
+                                <circle cx="12" cy="12" r="3" />
+                            </svg>
+                        </div>
+
+                        <div class="d-flex justify-content-between gap-1   second-notif mt-2 p-0 overflow-x-auto ">
+                            <h3>All</h3>
+                            <h3 class="sub">Priority</h3>
+                            <h3 class="sub">Mentions</h3>
+                        </div>
+                    </div>
+
+                    <div class="under pb-3">
+                        <div class="sub-boxes d-flex gap-2 flex-row justify-content-center align-items-center ">
+                            <svg class=" grok2   " xmlns="http://www.w3.org/2000/svg "
+                                viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                                <path fill="rgb(255, 255, 255)"
+                                    d="M453.2 112L523.8 112L369.6 288.2L551 528L409 528L297.7 382.6L170.5 528L99.8 528L264.7 339.5L90.8 112L236.4 112L336.9 244.9L453.2 112zM428.4 485.8L467.5 485.8L215.1 152L173.1 152L428.4 485.8z" />
+                            </svg>
+                            <div class="x-review mt-2">
+                                There was a login to your account @ceej_jj from a new device on May 15, 2026. Review it
+                                now. <span>·
+                                    May 15</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="under pb-3">
+                        <div class="sub-boxes d-flex gap-2 justify-content-center align-items-center ">
+                            <svg class=" grok2   " xmlns="http://www.w3.org/2000/svg "
+                                viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                                <path fill="rgb(255, 255, 255)"
+                                    d="M453.2 112L523.8 112L369.6 288.2L551 528L409 528L297.7 382.6L170.5 528L99.8 528L264.7 339.5L90.8 112L236.4 112L336.9 244.9L453.2 112zM428.4 485.8L467.5 485.8L215.1 152L173.1 152L428.4 485.8z" />
+                            </svg>
+                            <div class="x-review mt-2">
+                                There was a login to your account @ceej_jj from a new device on May 15, 2026. Review it
+                                now. <span>·
+                                    May 15</span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                    <div class="under pb-1">
+                        <div class=" sub-boxes d-flex gap-2 flex-row justify-content-center align-items-center">
+                            <svg class="grok3" xmlns="http://w3.org" viewBox="0 0 24 24" width="30" height="30"
+                                fill="#808080">
+                                <!-- Outer Body and Original Top Ring -->
+                                <path fill-rule="evenodd" clip-rule="evenodd"
+                                    d="M17 8h-1V6c0-2.76-2.24-5-5-5S6 3.24 6 6v2H5c-1.66 0-3 1.34-3 3v8c0 1.66 1.34 3 3 3h14c1.66 0 3-1.34 3-3v-8c0-1.66-1.34-3-3-3zm-1.9 0H8.9V6c0-1.71 1.39-3.1 3.1-3.1 1.71 0 3.1 1.39 3.1 3.1v2zM10.5 13.5h3v3h-3v-3z" />
+                            </svg>
+                            <div class="x-review mt-2">
+                                Your password was reset on your account. Based on this change, additional changes to
+                                your account may be restricted temporarily. <span>·
+                                    May 15</span>
+
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="parent-02 pt-1 ">
+                        <div class="d-flex justify-content-between align-items-center px-3">
+                            <div class="d-flex flex-row  align-items-center">
+                                <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="#8E44AD" width="40" height="40">
+                                    <path
+                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                </svg>
+
+                                <div>
+                                    <img src="L3IckpFX_x96 copy 2.jpg" alt="" class="img1">
+
+                                </div>
+                            </div>
+
+                            <div>
+                                ...
+                            </div>
+                        </div>
+
+
+                        <div class="d-flex justify-content-between notif-cont">
+                            <h5 class="">
+                                DAMI FOREIGN🥶 <span class="notif-span"> ·
+                                    May 15 </span>
+
+                                <div class="parent-06 py-1">
+                                    <h5>
+
+                                        Omo see Davido and his daughter, imade don turn big girl o😳😂</h5>
+                                </div>
+                            </h5>
+
+
+                            <div class="">
+                                <img class="notif-img" src="_ (1) copy.jpeg" alt="">
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="parent-02 pt-1 ">
+                        <div class="d-flex justify-content-between align-items-center px-3">
+                            <div class="d-flex flex-row  align-items-center">
+                                <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="#8E44AD" width="40" height="40">
+                                    <path
+                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                </svg>
+
+                                <div>
+                                    <img src="L3IckpFX_x96 copy 2.jpg" alt="" class="img1">
+
+                                </div>
+                            </div>
+
+                            <div>
+                                ...
+                            </div>
+                        </div>
+
+
+                        <div class="d-flex justify-content-between notif-cont">
+                            <h5 class="">
+                                DAMI FOREIGN🥶 <span class="notif-span"> ·
+                                    May 15 </span>
+
+                                <div class="parent-06 py-1">
+                                    <h5>
+
+                                        Omo see Davido and his daughter, imade don turn big girl o😳😂</h5>
+                                </div>
+                            </h5>
+
+
+                            <div class="">
+                                <img class="notif-img" src="_ (1) copy.jpeg" alt="">
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+                    <div class="parent-02 pt-1 ">
+                        <div class="d-flex justify-content-between align-items-center px-3">
+                            <div class="d-flex flex-row  align-items-center">
+                                <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="#8E44AD" width="40" height="40">
+                                    <path
+                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                </svg>
+
+                                <div>
+                                    <img src="L3IckpFX_x96 copy 2.jpg" alt="" class="img1">
+
+                                </div>
+                            </div>
+
+                            <div>
+                                ...
+                            </div>
+                        </div>
+
+
+                        <div class="d-flex justify-content-between notif-cont">
+                            <h5 class="">
+                                DAMI FOREIGN🥶 <span class="notif-span"> ·
+                                    May 15 </span>
+
+                                <div class="parent-06 py-1">
+                                    <h5>
+
+                                        Omo see Davido and his daughter, imade don turn big girl o😳😂</h5>
+                                </div>
+                            </h5>
+
+
+                            <div class="">
+                                <img class="notif-img" src="_ (1) copy.jpeg" alt="">
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+                    <div class="parent-02 pt-1 ">
+                        <div class="d-flex justify-content-between align-items-center px-3">
+                            <div class="d-flex flex-row  align-items-center">
+                                <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="#8E44AD" width="40" height="40">
+                                    <path
+                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                </svg>
+
+                                <div>
+                                    <img src="L3IckpFX_x96 copy 2.jpg" alt="" class="img1">
+
+                                </div>
+                            </div>
+
+                            <div>
+                                ...
+                            </div>
+                        </div>
+
+
+                        <div class="d-flex justify-content-between notif-cont">
+                            <h5 class="">
+                                DAMI FOREIGN🥶 <span class="notif-span"> ·
+                                    May 15 </span>
+
+                                <div class="parent-06 py-1">
+                                    <h5>
+
+                                        Omo see Davido and his daughter, imade don turn big girl o😳😂</h5>
+                                </div>
+                            </h5>
+
+
+                            <div class="">
+                                <img class="notif-img" src="_ (1) copy.jpeg" alt="">
+                            </div>
+
+
+                        </div>
+
+                    </div>
+
+                    <div class="parent-02 pt-1 ">
+                        <div class="d-flex justify-content-between align-items-center px-3">
+                            <div class="d-flex flex-row  align-items-center">
+                                <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="#8E44AD" width="40" height="40">
+                                    <path
+                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                </svg>
+
+                                <div>
+                                    <img src="L3IckpFX_x96 copy 2.jpg" alt="" class="img1">
+
+                                </div>
+                            </div>
+
+                            <div>
+                                ...
+                            </div>
+                        </div>
+
+
+                        <div class=" notif-cont">
+                            <h5 class="">
+                                DAMI FOREIGN🥶 <span class="notif-span"> ·
+                                    May 15 </span>
+
+                                <div class="parent-06 py-1">
+                                    <h5>
+
+                                        Omo see Davido and his daughter, imade don turn big girl o😳😂</h5>
+                                </div>
+                            </h5>
+
+
+                            
+
+
+                        </div>
+
+                    </div>
+                    
+
+                    <div class="parent-02 pt-1 ">
+                        <div class="d-flex justify-content-between align-items-center px-3">
+                            <div class="d-flex flex-row  align-items-center">
+                                <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="#8E44AD" width="40" height="40">
+                                    <path
+                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                </svg>
+
+                                <div>
+                                    <img src="L3IckpFX_x96 copy 2.jpg" alt="" class="img1">
+
+                                </div>
+                            </div>
+
+                            <div>
+                                ...
+                            </div>
+                        </div>
+
+
+                        <div class=" notif-cont">
+                            <h5 class="">
+                                DAMI FOREIGN🥶 <span class="notif-span"> ·
+                                    May 15 </span>
+
+                                <div class="parent-06 py-1">
+                                    <h5>
+
+                                        Omo see Davido and his daughter, imade don turn big girl o😳😂</h5>
+                                </div>
+                            </h5>
+
+
+                            
+
+
+                        </div>
+
+                    </div>
+
+                    <div class="parent-02 pt-1 ">
+                        <div class="d-flex justify-content-between align-items-center px-3">
+                            <div class="d-flex flex-row  align-items-center">
+                                <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="#8E44AD" width="40" height="40">
+                                    <path
+                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                </svg>
+
+                                <div>
+                                    <img src="L3IckpFX_x96 copy 2.jpg" alt="" class="img1">
+
+                                </div>
+                            </div>
+
+                            <div>
+                                ...
+                            </div>
+                        </div>
+
+
+                        <div class=" notif-cont">
+                            <h5 class="">
+                                DAMI FOREIGN🥶 <span class="notif-span"> ·
+                                    May 15 </span>
+
+                                <div class="parent-06 py-1">
+                                    <h5>
+
+                                        Omo see Davido and his daughter, imade don turn big girl o😳😂</h5>
+                                </div>
+                            </h5>
+
+
+                            
+
+
+                        </div>
+
+                    </div>
+
+                    <div class="parent-02 pt-1 ">
+                        <div class="d-flex justify-content-between align-items-center px-3">
+                            <div class="d-flex flex-row  align-items-center">
+                                <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="#8E44AD" width="40" height="40">
+                                    <path
+                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                </svg>
+
+                                <div>
+                                    <img src="L3IckpFX_x96 copy 2.jpg" alt="" class="img1">
+
+                                </div>
+                            </div>
+
+                            <div>
+                                ...
+                            </div>
+                        </div>
+
+
+                        <div class=" notif-cont">
+                            <h5 class="">
+                                DAMI FOREIGN🥶 <span class="notif-span"> ·
+                                    May 15 </span>
+
+                                <div class="parent-06 py-1">
+                                    <h5>
+
+                                        Omo see Davido and his daughter, imade don turn big girl o😳😂</h5>
+                                </div>
+                            </h5>
+
+
+                            
+
+
+                        </div>
+
+                    </div>
+
+                    <div class="parent-02 pt-1 ">
+                        <div class="d-flex justify-content-between align-items-center px-3">
+                            <div class="d-flex flex-row  align-items-center">
+                                <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="#8E44AD" width="40" height="40">
+                                    <path
+                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                </svg>
+
+                                <div>
+                                    <img src="L3IckpFX_x96 copy 2.jpg" alt="" class="img1">
+
+                                </div>
+                            </div>
+
+                            <div>
+                                ...
+                            </div>
+                        </div>
+
+
+                        <div class=" notif-cont">
+                            <h5 class="">
+                                DAMI FOREIGN🥶 <span class="notif-span"> ·
+                                    May 15 </span>
+
+                                <div class="parent-06 py-1">
+                                    <h5>
+
+                                        Omo see Davido and his daughter, imade don turn big girl o😳😂</h5>
+                                </div>
+                            </h5>
+
+
+                            
+
+
+                        </div>
+
+                    </div>
+                    <div class="parent-02 pt-1 ">
+                        <div class="d-flex justify-content-between align-items-center px-3">
+                            <div class="d-flex flex-row  align-items-center">
+                                <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="#8E44AD" width="40" height="40">
+                                    <path
+                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                </svg>
+
+                                <div>
+                                    <img src="L3IckpFX_x96 copy 2.jpg" alt="" class="img1">
+
+                                </div>
+                            </div>
+
+                            <div>
+                                ...
+                            </div>
+                        </div>
+
+
+                        <div class=" notif-cont">
+                            <h5 class="">
+                                DAMI FOREIGN🥶 <span class="notif-span"> ·
+                                    May 15 </span>
+
+                                <div class="parent-06 py-1">
+                                    <h5>
+
+                                        Omo see Davido and his daughter, imade don turn big girl o😳😂</h5>
+                                </div>
+                            </h5>
+
+
+                            
+
+
+                        </div>
+
+                    </div>
+                    <div class="parent-02 pt-1 ">
+                        <div class="d-flex justify-content-between align-items-center px-3">
+                            <div class="d-flex flex-row  align-items-center">
+                                <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="#8E44AD" width="40" height="40">
+                                    <path
+                                        d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z" />
+                                </svg>
+
+                                <div>
+                                    <img src="L3IckpFX_x96 copy 2.jpg" alt="" class="img1">
+
+                                </div>
+                            </div>
+
+                            <div>
+                                ...
+                            </div>
+                        </div>
+
+
+                        <div class=" notif-cont">
+                            <h5 class="">
+                                DAMI FOREIGN🥶 <span class="notif-span"> ·
+                                    May 15 </span>
+
+                                <div class="parent-06 py-1">
+                                    <h5>
+
+                                        Omo see Davido and his daughter, imade don turn big girl o😳😂</h5>
+                                </div>
+                            </h5>
+
+
+                            
+
+
+                        </div>
+
+                    </div>
+
+
+
+
+                </nav>
+                <!-- <div>
+                    <svg xmlns="http://w3.org" viewBox="0 0 24 24" fill="#8E44AD" width="24" height="24">
+  <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
+</svg>
+                </div> -->
+
+
+
+
+            </main>
+
+            <!-- last end -->
+            <aside class="d-none d-lg-block col-lg-4 col-xl-4   border-start border-secondary right-sidebar   "
+                style="border-color: #2F3336 !important; min-height: 100vh;  ">
+                <div class=" position-sticky top-0   right-content ">
+
+
+                    <div class="dropdown x-search-box position-sticky  top-0   ">
+
+
+
+                        <div style="position: relative;" class="ms-3  py-2">
+                            <div>
+                                <svg style="position: absolute;  " class="svg21" xmlns="http://www.w3.org/2000/svg"
+                                    viewBox="0 0 640 640"><!--!Font Awes.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                                    <path fill="rgb(111, 114, 120)"
+                                        d="M480 272C480 317.9 465.1 360.3 440 394.7L566.6 521.4C579.1 533.9 579.1 554.2 566.6 566.7C554.1 579.2 533.8 579.2 521.3 566.7L394.7 440C360.3 465.1 317.9 480 272 480C157.1 480 64 386.9 64 272C64 157.1 157.1 64 272 64C386.9 64 480 157.1 480 272zM272 416C351.5 416 416 351.5 416 272C416 192.5 351.5 128 272 128C192.5 128 128 192.5 128 272C128 351.5 192.5 416 272 416z" />
+                                </svg>
+                                <input class="x-search-input bg-black " type="text" name="" id="" placeholder="search">
+                            </div>
+                        </div>
+                        <div class="">
+                            <ul class="dropdown-menu x-search-dropdown ms-xl-4 ms-lg-2 bg-black border   "
+                                style=" width: 100%; max-width: 370px; height: 100px;    border-radius: 15px;">
+
+
+                            </ul>
+                        </div>
+
+
+                    </div>
+
+                    <div>
+                        <div class="w-100  ms-2 d-flex justify-content-center" style="padding-top: 12px;">
+                            <div class="premium-card">
+                                <div class="premium-card-header">
+                                    <h3>Subscribe to Premium</h3>
+                                    <button class="premium-sale-button">50% off</button>
+
+                                </div>
+                                <p>Get rid of ads, see your analytics, boost your replies and unlock 20+ features.</p>
+                                <div class="pt-3">
+                                    <button class="sub-button ">Subscribe</button>
+                                </div>
+
+
+
+                            </div>
+                        </div>
+
+
+
+                        <div class="w-100 py-3 ms-lg-2 ms-xl-3">
+                            <div
+                                style="width: 380px;  min-height: 300px; max-width: 100%;  background-color: rgb(0, 0, 0);   border-radius: 16px;   border: 1px solid rgb(49, 49, 49);">
+                                <div class="live-on-x">
+                                    <h3>Live on X</h3>
+
+                                    <div class="py-3 d-flex align-items-center">
+                                        <div style="display: flex; gap: 5px;">
+                                            <img src="no face boy copy.jpeg" alt=""
+                                                style="width: 20px; height: 20px; border-radius: 50%; ">
+
+                                            <div style="font-size: 14px; font-weight: bold;">MusicFan</div>
+                                        </div>
+
+                                        <svg viewBox="0 0 24 24" aria-label="Verified account"
+                                            style="width: 15px; height: 15px; fill: #1D9BF0; display: inline-block; vertical-align: text-bottom; margin-left: 2px; margin-top: 2px; flex-shrink: 0;">
+                                            <g>
+                                                <path
+                                                    d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.99-3.818-3.99-.48 0-.94.1-1.348.27C14.825 2.515 13.512 1.5 12 1.5s-2.825 1.015-3.423 2.28c-.406-.17-.866-.27-1.348-.27-2.108 0-3.818 1.78-3.818 3.99 0 .495.084.965.238 1.4-1.273.65-2.148 2.02-2.148 3.6 0 1.58.875 2.95 2.148 3.6-.154.435-.238.905-.238 1.4 0 2.21 1.71 3.99 3.818 3.99.48 0 .94-.1 1.348-.27.598 1.265 1.91 2.28 3.423 2.28s2.825-1.015 3.423-2.28c.406.17.866.27 1.348.27 2.108 0 3.818-1.78 3.818-3.99 0-.495-.084-.965-.238-1.4 1.273-.65 2.148-2.02 2.148-3.6zm-12.72 3.39l-3.21-3.21 1.41-1.42 1.8 1.8 4.74-4.74 1.42 1.42-6.16 6.15z">
+                                                </path>
+                                            </g>
+                                        </svg>
+                                        <span style="font-size: 14px; color: gray;">is hosting</span>
+
+
+                                    </div>
+                                    <div class="d-flex justify-content-between align-items-center"
+                                        style="font-weight: bold; font-size: 15px;">
+                                        Conversations
+                                        <div class="cluster "
+                                            style="border: 2px solid rgb(103, 17, 209) !important; border-radius: 999px; padding-right: 20px;">
+                                            <img src="no face boy copy.jpeg">
+                                            <img src="RANDOM - PHOTOS copy.jpeg">
+                                            <img src="RANDOM - PHOTOS.jpeg">
+                                            <span style="font-weight: bold; font-size: 15px;">+123</span>
+                                        </div>
+
+
+                                    </div>
+
+                                    <div class="py-3 d-flex align-items-center">
+                                        <div style="display: flex; gap: 5px;">
+                                            <img src="RANDOM - PHOTOS copy.jpeg" alt=""
+                                                style="width: 20px; height: 20px; border-radius: 50%; ">
+
+                                            <div style="font-size: 14px; font-weight: bold;">bawsa</div>
+                                        </div>
+
+                                        <svg viewBox="0 0 24 24" aria-label="Verified account"
+                                            style="width: 15px; height: 15px; fill: #1D9BF0; display: inline-block; vertical-align: text-bottom; margin-left: 2px; margin-top: 2px; flex-shrink: 0;">
+                                            <g>
+                                                <path
+                                                    d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.99-3.818-3.99-.48 0-.94.1-1.348.27C14.825 2.515 13.512 1.5 12 1.5s-2.825 1.015-3.423 2.28c-.406-.17-.866-.27-1.348-.27-2.108 0-3.818 1.78-3.818 3.99 0 .495.084.965.238 1.4-1.273.65-2.148 2.02-2.148 3.6 0 1.58.875 2.95 2.148 3.6-.154.435-.238.905-.238 1.4 0 2.21 1.71 3.99 3.818 3.99.48 0 .94-.1 1.348-.27.598 1.265 1.91 2.28 3.423 2.28s2.825-1.015 3.423-2.28c.406.17.866.27 1.348.27 2.108 0 3.818-1.78 3.818-3.99 0-.495-.084-.965-.238-1.4 1.273-.65 2.148-2.02 2.148-3.6zm-12.72 3.39l-3.21-3.21 1.41-1.42 1.8 1.8 4.74-4.74 1.42 1.42-6.16 6.15z">
+                                                </path>
+                                            </g>
+                                        </svg>
+                                        <span style="font-size: 14px; color: gray;">is hosting</span>
+
+
+                                    </div>
+
+                                    <div class="d-flex justify-content-between align-items-center"
+                                        style="font-weight: bold; font-size: 15px; ">
+                                        Grow here with mutual support...
+                                        <div class="cluster "
+                                            style="border: 2px solid rgb(103, 17, 209) !important; border-radius: 999px; padding-right: 20px; ">
+                                            <img src="Starship Flight 8 targeting Monday, March 3 🚀_.jpeg">
+                                            <img src="L3IckpFX_x96 copy.jpg">
+                                            <img src="RANDOM - PHOTOS.jpeg">
+
+                                            <span style="font-weight: bold; font-size: 15px; ">+123</span>
+                                        </div>
+
+
+                                    </div>
+
+                                    <div class="py-3 d-flex align-items-center">
+                                        <div style="display: flex; gap: 5px;">
+                                            <img src="RANDOM - PHOTOS copy.jpeg" alt=""
+                                                style="width: 20px; height: 20px; border-radius: 50%; ">
+
+                                            <div style="font-size: 14px; font-weight: bold;">bawsa</div>
+                                        </div>
+
+                                        <svg viewBox="0 0 24 24" aria-label="Verified account"
+                                            style="width: 15px; height: 15px; fill: #1D9BF0; display: inline-block; vertical-align: text-bottom; margin-left: 2px; margin-top: 2px; flex-shrink: 0;">
+                                            <g>
+                                                <path
+                                                    d="M22.5 12.5c0-1.58-.875-2.95-2.148-3.6.154-.435.238-.905.238-1.4 0-2.21-1.71-3.99-3.818-3.99-.48 0-.94.1-1.348.27C14.825 2.515 13.512 1.5 12 1.5s-2.825 1.015-3.423 2.28c-.406-.17-.866-.27-1.348-.27-2.108 0-3.818 1.78-3.818 3.99 0 .495.084.965.238 1.4-1.273.65-2.148 2.02-2.148 3.6 0 1.58.875 2.95 2.148 3.6-.154.435-.238.905-.238 1.4 0 2.21 1.71 3.99 3.818 3.99.48 0 .94-.1 1.348-.27.598 1.265 1.91 2.28 3.423 2.28s2.825-1.015 3.423-2.28c.406.17.866.27 1.348.27 2.108 0 3.818-1.78 3.818-3.99 0-.495-.084-.965-.238-1.4 1.273-.65 2.148-2.02 2.148-3.6zm-12.72 3.39l-3.21-3.21 1.41-1.42 1.8 1.8 4.74-4.74 1.42 1.42-6.16 6.15z">
+                                                </path>
+                                            </g>
+                                        </svg>
+                                        <span style="font-size: 14px; color: gray;">is hosting</span>
+
+
+                                    </div>
+
+                                    <div class="d-flex justify-content-between align-items-center"
+                                        style="font-weight: bold; font-size: 15px; ">
+                                        Grow here with mutual support...
+                                        <div class="cluster "
+                                            style="border: 2px solid rgb(103, 17, 209) !important; border-radius: 999px; padding-right: 20px; ">
+                                            <img src="Starship Flight 8 targeting Monday, March 3 🚀_.jpeg">
+                                            <img src="L3IckpFX_x96 copy.jpg">
+                                            <img src="RANDOM - PHOTOS.jpeg">
+
+                                            <span style="font-weight: bold; font-size: 15px; ">+123</span>
+                                        </div>
+
+
+                                    </div>
+
+
+
+
+
+                                </div>
+
+
+                            </div>
+
+
+                        </div>
+                        <div class="w-100 ms-lg-2 ms-xl-3">
+                            <div
+                                style="width: 380px; min-height: 400px; max-width: 100%; background-color: rgb(0, 0, 0); border-radius: 20px; border: 1px solid rgb(53, 51, 51); ">
+                                <div class="sub-box">
+                                    <div class="d-flex justify-content-between">
+                                        <h3 style="padding-bottom: 20px; font-size: 20px; font-weight: bold;">Todays
+                                            New's
+                                        </h3>
+                                        <div>
+                                            <svg style="width: 17px;" xmlns="http://www.w3.org/2000/svg"
+                                                viewBox="0 0 640 640"><!--!Font Awesome Free v7.2.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2026 Fonticons, Inc.-->
+                                                <path fill="white"
+                                                    d="M504.6 148.5C515.9 134.9 514.1 114.7 500.5 103.4C486.9 92.1 466.7 93.9 455.4 107.5L320 270L184.6 107.5C173.3 93.9 153.1 92.1 139.5 103.4C125.9 114.7 124.1 134.9 135.4 148.5L278.3 320L135.4 491.5C124.1 505.1 125.9 525.3 139.5 536.6C153.1 547.9 173.3 546.1 184.6 532.5L320 370L455.4 532.5C466.7 546.1 486.9 547.9 500.5 536.6C514.1 525.3 515.9 505.1 504.6 491.5L361.7 320L504.6 148.5z" />
+                                            </svg>
+                                        </div>
+                                    </div>
+
+                                    <div class="py-2">
+                                        <h4 style="font-size: 15px; font-weight: bold;">Nigerian Trader's Crashed
+                                            Ferrari
+                                            Still
+                                            Unrepaired After Three Months</h4>
+                                        <div class="cluster2  ">
+                                            <img src="L3IckpFX_x96 copy.jpg" alt="">
+                                            <img src="RANDOM - PHOTOS copy.jpeg" alt="">
+                                            <img src="Cinta Rahasia Elon Musk Terungkap di Acara Pelantikan Trump, Penuh Perhatian pada Shivon Zilis.jpeg"
+                                                alt="">
+                                            <span style="font-size: 12px; color: gray;">19 hours ago · Other · 1,766
+                                                posts</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="py-2">
+                                        <h4 style="font-size: 15px; font-weight: bold;">Nigerian Trader's Crashed
+                                            Ferrari
+                                            Still
+                                            Unrepaired After Three Months</h4>
+                                        <div class="cluster2  ">
+                                            <img src="L3IckpFX_x96 copy.jpg" alt="">
+                                            <img src="RANDOM - PHOTOS copy.jpeg" alt="">
+                                            <img src="Cinta Rahasia Elon Musk Terungkap di Acara Pelantikan Trump, Penuh Perhatian pada Shivon Zilis.jpeg"
+                                                alt="">
+                                            <span style="font-size: 12px; color: gray;">19 hours ago · Other · 1,766
+                                                posts</span>
+                                        </div>
+                                    </div>
+
+                                    <div class="py-2">
+                                        <h4 style="font-size: 15px; font-weight: bold;">Nigerian Trader's Crashed
+                                            Ferrari
+                                            Still
+                                            Unrepaired After Three Months</h4>
+                                        <div class="cluster2  ">
+                                            <img src="L3IckpFX_x96 copy.jpg" alt="">
+                                            <img src="RANDOM - PHOTOS copy.jpeg" alt="">
+                                            <img src="Cinta Rahasia Elon Musk Terungkap di Acara Pelantikan Trump, Penuh Perhatian pada Shivon Zilis.jpeg"
+                                                alt="">
+                                            <span style="font-size: 12px; color: gray;">19 hours ago · Other · 1,766
+                                                posts</span>
+                                        </div>
+                                    </div>
+
+
+                                </div>
+
+
+                            </div>
+                        </div>
+
+                        <div class="w-100 ms-lg-2 ms-xl-3 py-3">
+                            <div class="box-24">
+                                <div class="inner-box">
+                                    <h3 class="h1-text">What's Happening</h3>
+                                    <div class="d-flex justify-content-between sub-innerbox1">
+                                        <span>Politics · Trending</span>
+                                        <div>
+                                            ...
+                                        </div>
+                                    </div>
+                                    <h3>VeryDarkMan</h3>
+
+                                    <div class="d-flex justify-content-between sub-innerbox">
+                                        <span>Politics · Trending</span>
+                                        <div>
+                                            ...
+                                        </div>
+                                    </div>
+                                    <h3>VeryDarkMan</h3>
+
+                                    <div class="d-flex justify-content-between sub-innerbox">
+                                        <span>Politics · Trending</span>
+                                        <div>
+                                            ...
+                                        </div>
+                                    </div>
+                                    <h3>VeryDarkMan</h3>
+
+                                    <div class="show-more">
+                                        <h6>show more</h6>
+                                    </div>
+
+
+                                </div>
+
+                            </div>
+                        </div>
+
+                        <div class="w-100  " style="padding-bottom: 70px; ">
+                            <div class=" d-flex flex-wrap flex-shrink-0   about-last">
+                                <span>Terms of Service <span class="px-2">|</span> </span>
+                                <span>Privacy Policy <span class="px-2">|</span> </span>
+                                <span>Cookie policy <span class="px-2">|</span> </span>
+                                <span>Accessibility <span class="px-2">|</span> </span>
+                                <span>Ads info <span class="px-2">|</span> </span>
+                                <span class="px-2">More ... </span>
+                                <span class="px-2">© 2026 X Corp.</span>
+                            </div>
+                        </div>
+                    </div>
+
+
+                </div>
+
+
+
+
+            </aside>
+        </div>
+
+    </div>
+</body>
+
+</html>
