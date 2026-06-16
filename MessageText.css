@@ -1,0 +1,135 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.sidebar {
+    width: 60px !important;
+    flex-grow: 0 !important;
+    flex-shrink: 0 !important;
+    flex-basis: 60px !important;
+}
+
+.left-sidebar {
+    border-right: 1px solid rgb(42, 41, 41);
+}
+
+.right-sidebar {
+    border-left: 1px solid rgb(41, 40, 40);
+
+}
+.middle-sidebar h4{
+    color: white;
+    font-size: bold;
+    font-size: 21px;
+    font-weight: 500;
+
+}
+.navbar-1 span{
+    color: white;
+
+}
+.navbar-1{
+    border-radius: 999px;
+    
+ 
+    
+    border: 1px solid gray;
+    
+}
+.svg1{
+    border: 1px solid gray;
+    border-radius: 999px;
+    padding: 3px;
+    width: 30px;
+    
+}
+
+.picture{
+    margin-top: 60px;
+}
+.input01 input{
+    background-color: transparent;
+    border: 0;
+    outline: none;
+    color: rgb(112, 108, 108);
+  
+  
+   
+}
+.input01{
+    border-radius: 999px;
+    background-color: rgb(27, 26, 26);
+    display: flex;
+    gap: 2px;
+    padding: 10px;
+    margin-top: 5px;
+   
+ 
+
+}
+.searchIcon{
+    width: 20px;
+
+}
+
+.messageProfile{
+    margin-top: 30px;
+}
+
+
+.grok{
+    width: 40px;
+    padding: 5px;
+}
+.grok:hover{
+    background-color: rgba(231, 233, 234, 0.1);
+    border-radius: 999px;
+   
+   
+}
+
+.grok1{
+    width: 100px;
+    padding: 20px;
+    background-color: rgba(231, 233, 234, 0.1);
+     border-radius: 999px;
+}
+.secondPage{
+    height: 100vh;
+   text-align: center;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+.innerSecondpage h3{
+    color: white;
+    font-weight: bold;
+    font-size: 17px;
+
+}
+.innerSecondpage h4{
+    font-size: 16px;
+    color: rgb(90, 87, 87);
+
+
+}
+.innerSecondpage button{
+    padding: 8px;
+    border-radius: 999px;
+    font-weight: bold;
+    font-size: 16px;
+    border: 0;
+
+}
+.firstButton{
+    margin-top: 25px;
+}
+.messageIcon{
+    margin-bottom: 20px;
+}
+.borderPath{
+    border-bottom: 1px solid rgb(46, 44, 44);
+}
